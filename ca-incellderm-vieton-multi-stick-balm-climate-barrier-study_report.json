@@ -865,5 +865,9 @@
       ],
       "conclusion": "Le Baume Vieton Multi Stick d'INCELLDERM démontre une performance sensorielle supérieure et une stabilité structurelle dans les conditions hivernales canadiennes, en particulier pour combattre le chauffage intérieur sec. Avec un score Top-2-Box de 91,5 % pour le confort de texture, il répond efficacement aux besoins tactiles des consommateurs. Cependant, le NPS négatif (-14,0) met en évidence un écart significatif entre la satisfaction sensorielle et la confiance dans l'efficacité/la sécurité. Les obstacles clés incluent le scepticisme envers les ingrédients brevetés complexes et les préoccupations concernant les composants de cire synthétique. Le succès futur dépend de l'amélioration de la transparence clinique, de l'exploitation des partenariats B2B pour la distribution d'échantillons et de la simplification des récits d'ingrédients pour s'aligner sur la demande de réparateurs de barrière éprouvés comme la Niacinamide et l'Huile de Graine de Camélia Japonica."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
